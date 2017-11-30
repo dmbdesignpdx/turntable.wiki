@@ -1,4 +1,6 @@
-### A. Standard
+### Predefined Rules
+
+##### 1. Basic
 
 #### Center with Absolute Positioning
 ```scss
@@ -49,7 +51,7 @@
 @extend %widescreen;
 ```
 
-### B. With Options
+##### 2. With Options
 
 #### Box Shadow Sizes
 ```scss
