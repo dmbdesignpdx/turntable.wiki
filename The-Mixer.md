@@ -1,0 +1,121 @@
+##### Vendor-Prefixed Mixins
+
+All are setup to be just like the property accepting that property's valid values. These are the supported prefixed properties, at-rules, functions, pseudo-classes, and pseudo-elements:
+- align-content
+- align-items
+- align-self
+- animation
+- animation-delay
+- animation-direction
+- animation-duration
+- animation-fill-mode
+- animation-iteration-count
+- animation-name
+- animation-play-state
+- animation-timing-function
+- :any *
+- appearance
+
+- ::backdrop
+- backface-visibility
+- background-clip
+- box-sizing
+- box-shadow
+
+- clip-path
+
+- filter
+- flex
+- flex-basis
+- flex-direction
+- flex-grow
+- flex-shrink
+- flex-wrap
+- font-smoothing
+- :fullscreen
+
+- grid-align-self
+- grid-column-end
+- grid-column-span
+- grid-column-start
+- grid-justify-self
+- grid-row-end
+- grid-row-span
+- grid-row-start
+- grid-template-columns
+- grid-template-rows
+
+- image-rendering
+
+- justify-content
+
+- @keyframes
+
+- linear-gradient() *
+
+- mask
+- mask-clip
+- mask-image
+- mask-origin
+- mask-position
+- mask-repeat
+
+- object-fit
+- object-position
+- order
+
+- perspective
+- perspective-origin
+- ::placeholder
+- ::progress-bar
+
+- :read-only
+- :read-write
+
+- ::selection
+- ::slider-thumb
+- ::slider-runnable-track
+
+- tap-highlight-color
+- text-size-adjust
+- text-stroke
+- touch-action
+- transform
+- transform-style
+- transform-origin
+- transition
+- transition-delay
+- transition-duration
+
+- user-select
+
+- @viewport
+
+\* _uses variable objects_
+
+Example use:
+```scss
+@include transition(color 0.2s)
+```
+
+#### Flex/Inline-Flex and CSS Grid
+```scss
+@include display($type);
+```
+
+<dl>
+<dt>$type</dt>
+<dd>flex, inline-flex, grid</dd>
+</dl>
+
+#### Linear Gradients
+```scss
+@include linear-gradient($gradient, [$image])
+```
+
+<dl>
+<dt>$gradient</dt>
+<dd>Linear Gradient Value as a variable object.</dd>
+<dt>$image</dt>
+<dd>(optional) A path to an image as a variable object.</dd>
+</dl>
