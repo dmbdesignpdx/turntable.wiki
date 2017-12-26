@@ -14,11 +14,11 @@
 
 <dl>
 <dt>$transform</dt>
-<dd>Valid CSS transform value</dd>
+<dd>CSS `transform` value</dd>
 <dt>$transition</dt>
-<dd>Valid CSS transition value as a Variable Object</dd>
+<dd>CSS `transition` value as a _Variable Object_</dd>
 <dt>$transform-origin</dt>
-<dd>(optional) Valid CSS transform-origin value</dd>
+<dd>(optional) CSS `transform-origin` value</dd>
 </dl>
 
 <br>
@@ -75,9 +75,9 @@
 
 <dl>
 <dt>$transform</dt>
-<dd>Valid CSS transform value</dd>
+<dd>CSS `transform` value</dd>
 <dt>$transform-origin</dt>
-<dd>Valid CSS transform-origin value</dd>
+<dd>CSS `transform-origin` value</dd>
 </dl>
 
 <br>
@@ -111,9 +111,9 @@
 
 <dl>
 <dt>$x</dt>
-<dd>CSS overflow-x value</dd>
+<dd>CSS `overflow-x` value</dd>
 <dt>$y</dt>
-<dd>CSS overflow-y value</dd>
+<dd>CSS `overflow-y` value</dd>
 </dl>
 
 <br>
@@ -368,9 +368,9 @@
 
 <dl>
 <dt>$perspective</dt>
-<dd>Valid CSS perspective value</dd>
+<dd>CSS `perspective` value</dd>
 <dt>$perspective-origin</dt>
-<dd>Valid CSS perspective-origin value</dd>
+<dd>CSS `perspective-origin` value</dd>
 </dl>
 
 <br>
