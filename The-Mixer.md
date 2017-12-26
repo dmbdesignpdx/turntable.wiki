@@ -91,7 +91,7 @@ All are setup to be just like the property accepting that property's valid value
 
 - @viewport
 
-\* _uses variable objects_
+\* use _variable objects_
 
 Example use:
 ```scss

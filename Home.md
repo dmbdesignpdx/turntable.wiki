@@ -1,5 +1,4 @@
 # Turntable Documentation
-All references are in **SCSS**.
 
 #### Variable Objects
 Some CSS values are comma seperated, so some `@include`s will need those values as variable objects. To create one, just wrap the values in parentheses.

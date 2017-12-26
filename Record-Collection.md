@@ -1,41 +1,8 @@
 ### Custom Mixins
 
-#### where();
-###### Absolute Positioning Shorthand (top-start)
-```scss
-@include where($top [$right] [$bottom] [$left]);
-```
-
-<dl>
-<dt>$top</dt>
-<dd>Pixel value or `auto` to skip. If only top value: right, bottom, and left are assumed to be the same value.</dd>
-<dt>$right</dt>
-<dd>(optional) Pixel value or `auto` to skip. If only top and right values: bottom is assumed to be the same as top and left the same as right.</dd>
-<dt>$bottom</dt>
-<dd>(optional) Pixel value `auto` to skip. If only top, right, and bottom values: left value is assumed to be the same as right.</dd>
-<dt>$left</dt>
-<dd>(optional) Pixel value or `auto` to skip.</dd>
-</dl>
-
-#### there();
-###### Absolute Positioning Shorthand (left-start)
-```scss
-@include there($left [$top] [$right] [$bottom]);
-```
-
-<dl>
-<dt>$left</dt>
-<dd>Pixel value or `auto` to skip. If only left value: top, right, and bottom are assumed to be the same value.</dd>
-<dt>$top</dt>
-<dd>(optional) Pixel value or `auto` to skip. If only left and top values: bottom is assumed to be the same as top and right the same as left.</dd>
-<dt>$right</dt>
-<dd>(optional) Pixel value `auto` to skip. If only left, top, and right values: bottom value is assumed to be the same as top.</dd>
-<dt>$bottom</dt>
-<dd>(optional) Pixel value or `auto` to skip.</dd>
-</dl>
-
+<br>
 #### animate();
-###### Transform with Translate and Transform-Origin
+###### Transform with Transition and Transform-Origin
 ```scss
 @include animate($transform, $transition, [$transform-origin]);
 ```
@@ -49,47 +16,21 @@
 <dd>(optional) Valid CSS transform-origin value</dd>
 </dl>
 
-#### change();
-###### Transform with Transform-Origin
-
+<br>
+#### between(){};
+###### Media Query with Min-width and Max-width
 ```scss
-@include change($transform, $transform-origin);
+@include between($min, $max){ content };
 ```
 
 <dl>
-<dt>$transform</dt>
-<dd>Valid CSS transform value</dd>
-<dt>$transform-origin</dt>
-<dd>Valid CSS transform-origin value</dd>
+<dt>$min</dt>
+<dd>Pixel value</dd>
+<dt>$max</dt>
+<dd>Pixel value</dd>
 </dl>
 
-#### view();
-###### Perspective with Perspective-Origin
-
-```scss
-@include view($perspective, $perspective-origin);
-```
-
-<dl>
-<dt>$perspective</dt>
-<dd>Valid CSS perspective value</dd>
-<dt>$perspective-origin</dt>
-<dd>Valid CSS perspective-origin value</dd>
-</dl>
-
-#### size();
-###### Width and Height Shorthand
-```scss
-@include size($width [$height]);
-```
-
-<dl>
-<dt>$width</dt>
-<dd>Pixel/Percentage value</dd>
-<dt>$height</dt>
-<dd>(optional) Pixel/Percentage value. If blank, height is assumed to be the same as width.</dd>
-</dl>
-
+<br>
 #### bound();
 ###### SVG Stroke Shorthand
 ```scss
@@ -105,19 +46,22 @@
 <dd>(optional) `dashed` or `dotted`</dd>
 </dl>
 
-#### xy();
-###### Position with Left and Top
+<br>
+#### change();
+###### Transform with Transform-Origin
+
 ```scss
-@include xy($left $top);
+@include change($transform, $transform-origin);
 ```
 
 <dl>
-<dt>$left</dt>
-<dd>Pixel/Percentage value</dd>
-<dt>$top</dt>
-<dd>Pixel/Percentage value</dd>
+<dt>$transform</dt>
+<dd>Valid CSS transform value</dd>
+<dt>$transform-origin</dt>
+<dd>Valid CSS transform-origin value</dd>
 </dl>
 
+<br>
 #### circle();
 ###### Create a Circle
 ```scss
@@ -129,53 +73,23 @@
 <dd>Pixel value</dd>
 </dl>
 
-#### oval();
-###### Create an Oval
+<br>
+#### flowage();
+###### Overflow X and Y Shorthand
 ```scss
-@include oval($width $height);
+@include flowage($x $y);
 ```
 
 <dl>
-<dt>$width</dt>
-<dd>Pixel value</dd>
-<dt>$height</dt>
-<dd>Pixel value</dd>
+<dt>$x</dt>
+<dd>CSS overflow-x value</dd>
+<dt>$y</dt>
+<dd>CSS overflow-y value</dd>
 </dl>
 
-#### triangle();
-###### Create a Triangle
-```scss
-@include triangle($width $height, $color, [$rotate]);
-```
-
-<dl>
-<dt>$width</dt>
-<dd>Pixel value</dd>
-<dt>$height</dt>
-<dd>Pixel value</dd>
-<dt>$color</dt>
-<dd>Color value</dd>
-<dt>$rotate</dt>
-<dd>(optional) Degree value</dd>
-</dl>
-
-#### parallelogram();
-###### Create a Parallelogram
-```scss
-@include parallelogram($width $height, $skew);
-```
-
-<dl>
-<dt>$width</dt>
-<dd>Pixel value</dd>
-<dt>$height</dt>
-<dd>Pixel value</dd>
-<dt>$skew</dt>
-<dd>Degree value</dd>
-</dl>
-
+<br>
 #### heart();
-#### Create a Heart
+###### Create a Heart
 ```scss
 @include heart($width, $color);
 ```
@@ -187,32 +101,7 @@
 <dd>Color value</dd>
 </dl>
 
-#### ratio();
-###### Have an Element Maintain a Ratio
-```scss
-@include ratio($width, [$length]);
-```
-
-<dl>
-<dt>$width</dt>
-<dd>Number value</dd>
-<dt>$length</dt>
-<dd>(optional) Number value. If blank, 1:1 ratio is assumed.</dd>
-</dl>
-
-#### opaque();
-###### Opacity with Blend Mode
-```scss
-@include opaque($amount, $type);
-```
-
-<dl>
-<dt>$amount</dt>
-<dd>Number value (0–1)</dd>
-<dt>$type</dt>
-<dd>Type of blend mode (multiply, screen, etc.)</dd>
-</dl>
-
+<br>
 #### maxwidth(){};
 ###### Media Query with Max-width
 ```scss
@@ -224,6 +113,7 @@
 <dd>Pixel value</dd>
 </dl>
 
+<br>
 #### minwidth(){};
 ###### Media Query with Min-width
 ```scss
@@ -235,19 +125,7 @@
 <dd>Pixel value</dd>
 </dl>
 
-#### between(){};
-###### Media Query with Min-width and Max-width
-```scss
-@include between($min, $max){ content };
-```
-
-<dl>
-<dt>$min</dt>
-<dd>Pixel value</dd>
-<dt>$max</dt>
-<dd>Pixel value</dd>
-</dl>
-
+<br>
 #### numName(){};
 ###### Create Classes/IDs with a Common Name and Sequential Numbers
 ```scss
@@ -265,6 +143,51 @@
 <dd>(optional) Number value. Defines what number to start with. Default is 1.</dd>
 </dl>
 
+<br>
+#### opaque();
+###### Opacity with Blend Mode
+```scss
+@include opaque($amount, $type);
+```
+
+<dl>
+<dt>$amount</dt>
+<dd>Number value (0–1)</dd>
+<dt>$type</dt>
+<dd>Type of blend mode (multiply, screen, etc.)</dd>
+</dl>
+
+<br>
+#### oval();
+###### Create an Oval
+```scss
+@include oval($width $height);
+```
+
+<dl>
+<dt>$width</dt>
+<dd>Pixel value</dd>
+<dt>$height</dt>
+<dd>Pixel value</dd>
+</dl>
+
+<br>
+#### parallelogram();
+###### Create a Parallelogram
+```scss
+@include parallelogram($width $height, $skew);
+```
+
+<dl>
+<dt>$width</dt>
+<dd>Pixel value</dd>
+<dt>$height</dt>
+<dd>Pixel value</dd>
+<dt>$skew</dt>
+<dd>Degree value</dd>
+</dl>
+
+<br>
 #### preName(){};
 ###### Create Classes/IDs with a Common Prefix on Different Names
 ```scss
@@ -280,6 +203,7 @@
 <dd>Text value. Comma seprated list.</dd>
 </dl>
 
+<br>
 #### postName(){};
 ###### Create Classes/IDs with a Common Name on Different Postfixes
 ```scss
@@ -295,29 +219,113 @@
 <dd>Text value. Comma seprated list.</dd>
 </dl>
 
-#### flowage();
-###### Overflow X and Y Shorthand
+<br>
+#### ratio();
+###### Have an Element Maintain a Ratio
 ```scss
-@include flowage($x $y);
+@include ratio($width, [$length]);
 ```
 
 <dl>
-<dt>$x</dt>
-<dd>CSS overflow-x value</dd>
-<dt>$y</dt>
-<dd>CSS overflow-y value</dd>
+<dt>$width</dt>
+<dd>Number value</dd>
+<dt>$length</dt>
+<dd>(optional) Number value. If blank, 1:1 ratio is assumed.</dd>
 </dl>
 
-
-#### shades();
-###### Lighten or Darken a Color
+<br>
+#### size();
+###### Width and Height Shorthand
 ```scss
-@include shades($color, $amount);
+@include size($width [$height]);
 ```
 
 <dl>
+<dt>$width</dt>
+<dd>Pixel/Percentage value</dd>
+<dt>$height</dt>
+<dd>(optional) Pixel/Percentage value. If blank, height is assumed to be the same as width.</dd>
+</dl>
+
+<br>
+#### there();
+###### Absolute Positioning Shorthand (left-start)
+```scss
+@include there($left [$top] [$right] [$bottom]);
+```
+
+<dl>
+<dt>$left</dt>
+<dd>Pixel value or `auto` to skip. If only left value: top, right, and bottom are assumed to be the same value.</dd>
+<dt>$top</dt>
+<dd>(optional) Pixel value or `auto` to skip. If only left and top values: bottom is assumed to be the same as top and right the same as left.</dd>
+<dt>$right</dt>
+<dd>(optional) Pixel value `auto` to skip. If only left, top, and right values: bottom value is assumed to be the same as top.</dd>
+<dt>$bottom</dt>
+<dd>(optional) Pixel value or `auto` to skip.</dd>
+</dl>
+
+<br>
+#### triangle();
+###### Create a Triangle
+```scss
+@include triangle($width $height, $color, [$rotate]);
+```
+
+<dl>
+<dt>$width</dt>
+<dd>Pixel value</dd>
+<dt>$height</dt>
+<dd>Pixel value</dd>
 <dt>$color</dt>
 <dd>Color value</dd>
-<dt>$amount</dt>
-<dd>Number value. Positive numbers will lighten and negative numbers will darken.</dd>
+<dt>$rotate</dt>
+<dd>(optional) Degree value</dd>
+</dl>
+
+<br>
+#### view();
+###### Perspective with Perspective-Origin
+
+```scss
+@include view($perspective, $perspective-origin);
+```
+
+<dl>
+<dt>$perspective</dt>
+<dd>Valid CSS perspective value</dd>
+<dt>$perspective-origin</dt>
+<dd>Valid CSS perspective-origin value</dd>
+</dl>
+
+<br>
+#### where();
+###### Absolute Positioning Shorthand (top-start)
+```scss
+@include where($top [$right] [$bottom] [$left]);
+```
+
+<dl>
+<dt>$top</dt>
+<dd>Pixel value or `auto` to skip. If only top value: right, bottom, and left are assumed to be the same value.</dd>
+<dt>$right</dt>
+<dd>(optional) Pixel value or `auto` to skip. If only top and right values: bottom is assumed to be the same as top and left the same as right.</dd>
+<dt>$bottom</dt>
+<dd>(optional) Pixel value `auto` to skip. If only top, right, and bottom values: left value is assumed to be the same as right.</dd>
+<dt>$left</dt>
+<dd>(optional) Pixel value or `auto` to skip.</dd>
+</dl>
+
+<br>
+#### xy();
+###### Position with Left and Top
+```scss
+@include xy($left $top);
+```
+
+<dl>
+<dt>$left</dt>
+<dd>Pixel/Percentage value</dd>
+<dt>$top</dt>
+<dd>Pixel/Percentage value</dd>
 </dl>

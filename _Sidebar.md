@@ -4,6 +4,6 @@
 
 [**The Mixer**](https://github.com/dmbdesignpdx/turntable/wiki/the-mixer)
 
-[**Samples**](https://github.com/dmbdesignpdx/turntable/wiki/samples)
+[**Presets**](https://github.com/dmbdesignpdx/turntable/wiki/presets)
 
-[**Patterns**](https://github.com/dmbdesignpdx/turntable/wiki/patterns)
+[**Samples**](https://github.com/dmbdesignpdx/turntable/wiki/samples)

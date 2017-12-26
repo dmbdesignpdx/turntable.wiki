@@ -1,68 +1,50 @@
-### Predefined Rules
+### Custom Functions
 
-##### 1. Basic
-
-#### Center with Absolute Positioning
+<br>
+#### shades();
+###### Lighten or Darken a Color
 ```scss
-@include ctrAbs;
-//or
-@extend %ctrAbs;
+shades($color, $amount)
 ```
 
-#### Center with Flexbox
-```scss
-@include ctrBox;
-//or
-@extend %ctrBox;
-```
-
-#### Font Antialiasing for OSX
-```scss
-@include smoothFonts;
-//or
-@extend %smoothFonts;
-```
-
-#### No Text Size Adjusting
-```scss
-@include noTextAdjust;
-//or
-@extend %noTextAdjust;
-```
-
-#### Remove Default Appearance
-```scss
-@include noDefault;
-//or
-@extend %noDefault;
-```
-
-#### No User Selecting
-```scss
-@include noSelect;
-//or
-@extend %noSelect;
-```
-
-#### Use Widescreen 16:9 Ratio
-```scss
-@include widescreen;
-//or
-@extend %widescreen;
-```
-
-##### 2. With Options
-
-#### Box Shadow Sizes
-```scss
-@include useShadow($size);
-```
 <dl>
-<dt>$size</dt>
-<dd>xs, s, m, l</dd>
+<dt>$color</dt>
+<dd>Color value</dd>
+<dt>$amount</dt>
+<dd>Number value. Positive numbers will lighten and negative numbers will darken.</dd>
 </dl>
 
-##### extend equivalent:
+<br>
+#### rel();
+###### Relative to 100%
 ```scss
-@extend %useShadow-[$size];
+rel($amount)
 ```
+<dl>
+<dt>$amount</dt>
+<dd>Number value. Positive numbers will be over 100% and negative numbers will be less.</dd>
+</dl>
+
+<br>
+#### ts();
+###### True Shadow
+```scss
+ts($opacity)
+```
+
+<dl>
+<dt>$opacity</dt>
+<dd>Number value (0-1).</dd>
+</dl>
+
+<br>
+#### hex();
+###### Force-Convert to Hex Value
+```scss
+hex($color)
+```
+
+<dl>
+<dt>$color</dt>
+<dd>Color value.</dd>
+</dl>
