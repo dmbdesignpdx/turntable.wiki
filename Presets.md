@@ -1,5 +1,7 @@
 ### Predefined Rules as Includes or Placeholders
 
+<br>
+
 ### A. Standard
 
 <br>
@@ -286,6 +288,7 @@
 @extend %withAll;
 ```
 
+<br>
 
 ### B. With Options
 
@@ -308,7 +311,11 @@
 @extend %useShadow-[$size];
 ```
 
+<br>
+
 ### C. Special
+
+<br>
 
 ##### Typography
 
@@ -316,7 +323,7 @@
 
 #### bodyCopy
 
-###### Uses `font-kerning: none; text-rendering: optimizeLegibility; word-spacing: 0.02em;`
+###### Uses `font-kerning:none; text-rendering:optimizeLegibility; word-spacing:0.02em;`
 
 ```scss
 @include bodyCopy;
@@ -328,13 +335,15 @@
 
 #### titles
 
-###### Uses `font-kerning: normal; text-rendering: geometricPrecision; word-spacing: 0.01em;`
+###### Uses `font-kerning:normal; text-rendering:geometricPrecision; word-spacing:0.01em;`
 
 ```scss
 @include titles;
 //or
 @extend %titles;
 ```
+
+<br>
 
 ##### For Pseudo Elements
 
@@ -353,9 +362,9 @@
 </dl>
 
 ```scss
-@extend %pseudoRel; // display:block; position:relative
+@extend %pseudoRel;   // display:block; position:relative
 
-@extend %pseudoAbs; // display:block; position:absolute
+@extend %pseudoAbs;   // display:block; position:absolute
 
 @extend %pseudoInRel; // display:inline-block; position:relative
 
