@@ -1,7 +1,8 @@
 ### Custom Mixins
 
 <br>
-#### animate();
+
+#### animate()
 
 
 ###### Transform with Transition and Transform-Origin
@@ -21,6 +22,7 @@
 </dl>
 
 <br>
+
 #### between(){};
 
 
@@ -39,7 +41,8 @@
 </dl>
 
 <br>
-#### bound();
+
+#### bound()
 
 
 ###### SVG Stroke Shorthand
@@ -59,7 +62,8 @@
 </dl>
 
 <br>
-#### change();
+
+#### change()
 
 
 ###### Transform with Transform-Origin
@@ -77,7 +81,8 @@
 </dl>
 
 <br>
-#### circle();
+
+#### circle()
 
 
 ###### Create a Circle
@@ -93,7 +98,8 @@
 </dl>
 
 <br>
-#### flowage();
+
+#### flowage()
 
 
 ###### Overflow X and Y Shorthand
@@ -111,7 +117,8 @@
 </dl>
 
 <br>
-#### heart();
+
+#### heart()
 
 
 ###### Create a Heart
@@ -129,6 +136,7 @@
 </dl>
 
 <br>
+
 #### maxwidth(){};
 
 
@@ -145,6 +153,7 @@
 </dl>
 
 <br>
+
 #### minwidth(){};
 
 ###### Media Query with Min-width
@@ -159,6 +168,7 @@
 </dl>
 
 <br>
+
 #### numName(){};
 
 ###### Create Classes/IDs with a Common Name and Sequential Numbers
@@ -179,7 +189,8 @@
 </dl>
 
 <br>
-#### opaque();
+
+#### opaque()
 
 ###### Opacity with Blend Mode
 
@@ -195,7 +206,8 @@
 </dl>
 
 <br>
-#### oval();
+
+#### oval()
 
 ###### Create an Oval
 
@@ -211,7 +223,8 @@
 </dl>
 
 <br>
-#### parallelogram();
+
+#### parallelogram()
 
 ###### Create a Parallelogram
 
@@ -229,6 +242,7 @@
 </dl>
 
 <br>
+
 #### preName(){};
 
 ###### Create Classes/IDs with a Common Prefix on Different Names
@@ -247,6 +261,7 @@
 </dl>
 
 <br>
+
 #### postName(){};
 
 ###### Create Classes/IDs with a Common Name on Different Postfixes
@@ -265,7 +280,8 @@
 </dl>
 
 <br>
-#### ratio();
+
+#### ratio()
 
 ###### Have an Element Maintain a Ratio
 
@@ -281,7 +297,8 @@
 </dl>
 
 <br>
-#### size();
+
+#### size()
 
 ###### Width and Height Shorthand
 
@@ -297,7 +314,8 @@
 </dl>
 
 <br>
-#### there();
+
+#### there()
 
 ###### Absolute Positioning Shorthand (left-start)
 
@@ -317,7 +335,8 @@
 </dl>
 
 <br>
-#### triangle();
+
+#### triangle()
 
 ###### Create a Triangle
 
@@ -337,7 +356,8 @@
 </dl>
 
 <br>
-#### view();
+
+#### view()
 
 ###### Perspective with Perspective-Origin
 
@@ -354,7 +374,8 @@
 </dl>
 
 <br>
-#### where();
+
+#### where()
 
 ###### Absolute Positioning Shorthand (top-start)
 
@@ -374,7 +395,8 @@
 </dl>
 
 <br>
-#### xy();
+
+#### xy()
 
 ###### Position with Left and Top
 

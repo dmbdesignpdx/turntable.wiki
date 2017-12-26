@@ -2,7 +2,7 @@
 
 <br>
 
-#### shades();
+#### shades()
 
 ###### Lighten or Darken a Color
 
@@ -19,7 +19,7 @@ shades($color, $amount)
 
 <br>
 
-#### rel();
+#### rel()
 
 ###### Relative to 100%
 
@@ -34,7 +34,7 @@ rel($amount)
 
 <br>
 
-#### ts();
+#### ts()
 
 ###### True Shadow
 
@@ -49,7 +49,7 @@ ts($opacity)
 
 <br>
 
-#### hex();
+#### hex()
 
 ###### Force-Convert to Hex Value
 
