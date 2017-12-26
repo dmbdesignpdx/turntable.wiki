@@ -14,11 +14,11 @@
 
 <dl>
 <dt>$transform</dt>
-<dd>CSS `transform` value</dd>
+<dd>CSS <code>transform</code> value</dd>
 <dt>$transition</dt>
-<dd>CSS `transition` value as a _Variable Object_</dd>
+<dd>CSS <code>transition</code> value as a <i>Variable Object</i></dd>
 <dt>$transform-origin</dt>
-<dd>(optional) CSS `transform-origin` value</dd>
+<dd>(optional) CSS <code>transform-origin</code> value</dd>
 </dl>
 
 <br>
@@ -58,7 +58,7 @@
 <dt>$color</dt>
 <dd>Color value</dd>
 <dt>$type</dt>
-<dd>(optional) `dashed` or `dotted`</dd>
+<dd>(optional) <code>dashed</code> or <code>dotted</code></dd>
 </dl>
 
 <br>
@@ -75,9 +75,9 @@
 
 <dl>
 <dt>$transform</dt>
-<dd>CSS `transform` value</dd>
+<dd>CSS <code>transform</code> value</dd>
 <dt>$transform-origin</dt>
-<dd>CSS `transform-origin` value</dd>
+<dd>CSS <code>transform-origin</code> value</dd>
 </dl>
 
 <br>
@@ -111,9 +111,9 @@
 
 <dl>
 <dt>$x</dt>
-<dd>CSS `overflow-x` value</dd>
+<dd>CSS <code>overflow-x</code> value</dd>
 <dt>$y</dt>
-<dd>CSS `overflow-y` value</dd>
+<dd>CSS <code>overflow-y</code> value</dd>
 </dl>
 
 <br>
@@ -179,7 +179,7 @@
 
 <dl>
 <dt>$type</dt>
-<dd>`class` or `id`</dd>
+<dd><code>class</code> or <code>id</code></dd>
 <dt>$name</dt>
 <dd>Text value</dd>
 <dt>$end</dt>
@@ -253,7 +253,7 @@
 
 <dl>
 <dt>$type</dt>
-<dd>`class` or `id`</dd>
+<dd><code>class</code> or <code>id</code></dd>
 <dt>$prefix</dt>
 <dd>Text value</dd>
 <dt>$names</dt>
@@ -272,7 +272,7 @@
 
 <dl>
 <dt>$type</dt>
-<dd>`class` or `id`</dd>
+<dd><code>class</code> or <code>id</code></dd>
 <dt>$postfix</dt>
 <dd>Text value</dd>
 <dt>$names</dt>
@@ -325,13 +325,13 @@
 
 <dl>
 <dt>$left</dt>
-<dd>Pixel value or `auto` to skip. If only left value: top, right, and bottom are assumed to be the same value.</dd>
+<dd>Pixel value or <code>auto</code> to skip. If only left value: top, right, and bottom are assumed to be the same value.</dd>
 <dt>$top</dt>
-<dd>(optional) Pixel value or `auto` to skip. If only left and top values: bottom is assumed to be the same as top and right the same as left.</dd>
+<dd>(optional) Pixel value or <code>auto</code> to skip. If only left and top values: bottom is assumed to be the same as top and right the same as left.</dd>
 <dt>$right</dt>
-<dd>(optional) Pixel value `auto` to skip. If only left, top, and right values: bottom value is assumed to be the same as top.</dd>
+<dd>(optional) Pixel value <code>auto</code> to skip. If only left, top, and right values: bottom value is assumed to be the same as top.</dd>
 <dt>$bottom</dt>
-<dd>(optional) Pixel value or `auto` to skip.</dd>
+<dd>(optional) Pixel value or <code>auto</code> to skip.</dd>
 </dl>
 
 <br>
@@ -368,9 +368,9 @@
 
 <dl>
 <dt>$perspective</dt>
-<dd>CSS `perspective` value</dd>
+<dd>CSS <code>perspective</code> value</dd>
 <dt>$perspective-origin</dt>
-<dd>CSS `perspective-origin` value</dd>
+<dd>CSS <code>perspective-origin</code> value</dd>
 </dl>
 
 <br>
@@ -385,13 +385,13 @@
 
 <dl>
 <dt>$top</dt>
-<dd>Pixel value or `auto` to skip. If only top value: right, bottom, and left are assumed to be the same value.</dd>
+<dd>Pixel value or <code>auto</code> to skip. If only top value: right, bottom, and left are assumed to be the same value.</dd>
 <dt>$right</dt>
-<dd>(optional) Pixel value or `auto` to skip. If only top and right values: bottom is assumed to be the same as top and left the same as right.</dd>
+<dd>(optional) Pixel value or <code>auto</code> to skip. If only top and right values: bottom is assumed to be the same as top and left the same as right.</dd>
 <dt>$bottom</dt>
-<dd>(optional) Pixel value `auto` to skip. If only top, right, and bottom values: left value is assumed to be the same as right.</dd>
+<dd>(optional) Pixel value <code>auto</code> to skip. If only top, right, and bottom values: left value is assumed to be the same as right.</dd>
 <dt>$left</dt>
-<dd>(optional) Pixel value or `auto` to skip.</dd>
+<dd>(optional) Pixel value or <code>auto</code> to skip.</dd>
 </dl>
 
 <br>
