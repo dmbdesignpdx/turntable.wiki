@@ -1,8 +1,11 @@
 ### Custom Functions
 
 <br>
+
 #### shades();
+
 ###### Lighten or Darken a Color
+
 ```scss
 shades($color, $amount)
 ```
@@ -15,19 +18,26 @@ shades($color, $amount)
 </dl>
 
 <br>
+
 #### rel();
+
 ###### Relative to 100%
+
 ```scss
 rel($amount)
 ```
+
 <dl>
 <dt>$amount</dt>
 <dd>Number value. Positive numbers will be over 100% and negative numbers will be less.</dd>
 </dl>
 
 <br>
+
 #### ts();
+
 ###### True Shadow
+
 ```scss
 ts($opacity)
 ```
@@ -38,8 +48,11 @@ ts($opacity)
 </dl>
 
 <br>
+
 #### hex();
+
 ###### Force-Convert to Hex Value
+
 ```scss
 hex($color)
 ```

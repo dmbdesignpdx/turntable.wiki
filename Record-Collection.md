@@ -2,7 +2,11 @@
 
 <br>
 #### animate();
+
+
 ###### Transform with Transition and Transform-Origin
+
+
 ```scss
 @include animate($transform, $transition, [$transform-origin]);
 ```
@@ -18,7 +22,11 @@
 
 <br>
 #### between(){};
+
+
 ###### Media Query with Min-width and Max-width
+
+
 ```scss
 @include between($min, $max){ content };
 ```
@@ -32,7 +40,11 @@
 
 <br>
 #### bound();
+
+
 ###### SVG Stroke Shorthand
+
+
 ```scss
 @include bound($size $color [$type]);
 ```
@@ -48,7 +60,10 @@
 
 <br>
 #### change();
+
+
 ###### Transform with Transform-Origin
+
 
 ```scss
 @include change($transform, $transform-origin);
@@ -63,7 +78,11 @@
 
 <br>
 #### circle();
+
+
 ###### Create a Circle
+
+
 ```scss
 @include circle($diameter);
 ```
@@ -75,7 +94,11 @@
 
 <br>
 #### flowage();
+
+
 ###### Overflow X and Y Shorthand
+
+
 ```scss
 @include flowage($x $y);
 ```
@@ -89,7 +112,11 @@
 
 <br>
 #### heart();
+
+
 ###### Create a Heart
+
+
 ```scss
 @include heart($width, $color);
 ```
@@ -103,7 +130,11 @@
 
 <br>
 #### maxwidth(){};
+
+
 ###### Media Query with Max-width
+
+
 ```scss
 @include maxwidth($breakpoint){ content };
 ```
@@ -115,7 +146,9 @@
 
 <br>
 #### minwidth(){};
+
 ###### Media Query with Min-width
+
 ```scss
 @include minwidth($breakpoint){ content };
 ```
@@ -127,7 +160,9 @@
 
 <br>
 #### numName(){};
+
 ###### Create Classes/IDs with a Common Name and Sequential Numbers
+
 ```scss
 @include numName($type, $name, $end, [$start]){ content };
 ```
@@ -145,7 +180,9 @@
 
 <br>
 #### opaque();
+
 ###### Opacity with Blend Mode
+
 ```scss
 @include opaque($amount, $type);
 ```
@@ -159,7 +196,9 @@
 
 <br>
 #### oval();
+
 ###### Create an Oval
+
 ```scss
 @include oval($width $height);
 ```
@@ -173,7 +212,9 @@
 
 <br>
 #### parallelogram();
+
 ###### Create a Parallelogram
+
 ```scss
 @include parallelogram($width $height, $skew);
 ```
@@ -189,7 +230,9 @@
 
 <br>
 #### preName(){};
+
 ###### Create Classes/IDs with a Common Prefix on Different Names
+
 ```scss
 @include preName($type, $prefix, $names){ content };
 ```
@@ -205,7 +248,9 @@
 
 <br>
 #### postName(){};
+
 ###### Create Classes/IDs with a Common Name on Different Postfixes
+
 ```scss
 @include postName($type, $postfix, $names){ content };
 ```
@@ -221,7 +266,9 @@
 
 <br>
 #### ratio();
+
 ###### Have an Element Maintain a Ratio
+
 ```scss
 @include ratio($width, [$length]);
 ```
@@ -235,7 +282,9 @@
 
 <br>
 #### size();
+
 ###### Width and Height Shorthand
+
 ```scss
 @include size($width [$height]);
 ```
@@ -249,7 +298,9 @@
 
 <br>
 #### there();
+
 ###### Absolute Positioning Shorthand (left-start)
+
 ```scss
 @include there($left [$top] [$right] [$bottom]);
 ```
@@ -267,7 +318,9 @@
 
 <br>
 #### triangle();
+
 ###### Create a Triangle
+
 ```scss
 @include triangle($width $height, $color, [$rotate]);
 ```
@@ -285,7 +338,9 @@
 
 <br>
 #### view();
+
 ###### Perspective with Perspective-Origin
+
 
 ```scss
 @include view($perspective, $perspective-origin);
@@ -300,7 +355,9 @@
 
 <br>
 #### where();
+
 ###### Absolute Positioning Shorthand (top-start)
+
 ```scss
 @include where($top [$right] [$bottom] [$left]);
 ```
@@ -318,7 +375,9 @@
 
 <br>
 #### xy();
+
 ###### Position with Left and Top
+
 ```scss
 @include xy($left $top);
 ```

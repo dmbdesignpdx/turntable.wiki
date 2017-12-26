@@ -3,8 +3,11 @@
 ### A. Standard
 
 <br>
+
 #### box
+
 ###### Uses `display:flex`
+
 ```scss
 @include box;
 //or
@@ -12,8 +15,11 @@
 ```
 
 <br>
+
 #### clear
+
 ###### Clears Float with:
+
 ```scss
 &::after {
    display: table;
@@ -29,8 +35,11 @@
 ```
 
 <br>
+
 #### ctrAbs
+
 ###### Center with Absolute Positioning
+
 ```scss
 @include ctrAbs;
 //or
@@ -38,8 +47,11 @@
 ```
 
 <br>
+
 #### ctrBox
+
 ###### Center with Flexbox
+
 ```scss
 @include ctrBox;
 //or
@@ -47,8 +59,11 @@
 ```
 
 <br>
+
 #### ctrRel
+
 ###### Center with Relative Positioning
+
 ```scss
 @include ctrRel;
 //or
@@ -56,8 +71,11 @@
 ```
 
 <br>
+
 #### equal
+
 ###### Uses an equal ratio (1:1)
+
 ```scss
 @include equal;
 //or
@@ -65,8 +83,11 @@
 ```
 
 <br>
+
 #### golden
+
 ###### Uses Golden Ratio (1:1.618)
+
 ```scss
 @include ctrRel;
 //or
@@ -74,8 +95,11 @@
 ```
 
 <br>
+
 #### inlineBox
+
 ###### Uses `display:inline-flex`
+
 ```scss
 @include inlineBox;
 //or
@@ -83,8 +107,11 @@
 ```
 
 <br>
+
 #### noBounding
+
 ###### No Padding, Margin, Border, and Outline
+
 ```scss
 @include noBounding;
 //or
@@ -92,8 +119,11 @@
 ```
 
 <br>
+
 #### noBuffering
+
 ###### No Padding and Margin
+
 ```scss
 @include noBuffering;
 //or
@@ -101,8 +131,11 @@
 ```
 
 <br>
+
 #### noLooks
+
 ###### Remove Default Appearance
+
 ```scss
 @include noLooks;
 //or
@@ -110,8 +143,11 @@
 ```
 
 <br>
+
 #### noOuty
+
 ###### No Outline and Border
+
 ```scss
 @include noOuty;
 //or
@@ -119,8 +155,11 @@
 ```
 
 <br>
+
 #### noSelect
+
 ###### No User Selecting
+
 ```scss
 @include noSelect;
 //or
@@ -128,8 +167,11 @@
 ```
 
 <br>
+
 #### noSpacing
+
 ###### No Padding, Margin, and Border
+
 ```scss
 @include noSpacing;
 //or
@@ -137,8 +179,11 @@
 ```
 
 <br>
+
 #### noTap
+
 ###### No Highlight on Tap in Mobile
+
 ```scss
 @include noTap;
 //or
@@ -146,8 +191,11 @@
 ```
 
 <br>
+
 #### noTextAdjust
+
 ###### No Text Size Adjusting
+
 ```scss
 @include noTextAdjust;
 //or
@@ -155,8 +203,11 @@
 ```
 
 <br>
+
 #### smoothFonts
+
 ###### Font Antialiasing for OSX
+
 ```scss
 @include smoothFonts;
 //or
@@ -164,8 +215,11 @@
 ```
 
 <br>
+
 #### smoothMover
+
 ###### Uses `backface-visibility:hidden` on Animated Object
+
 ```scss
 @include smoothMover;
 //or
@@ -173,8 +227,11 @@
 ```
 
 <br>
+
 #### smoothParent
+
 ###### Uses `transform:preserve-3d` on Animated Object's Parent
+
 ```scss
 @include smoothParent;
 //or
@@ -182,8 +239,11 @@
 ```
 
 <br>
+
 #### standard
+
 ###### Use Standard Ratio (4:3)
+
 ```scss
 @include standard;
 //or
@@ -191,8 +251,11 @@
 ```
 
 <br>
+
 #### superSmooth
+
 ###### Uses `transform:translateZ(0)` on Animated Object
+
 ```scss
 @include superSmooth;
 //or
@@ -200,8 +263,11 @@
 ```
 
 <br>
+
 #### widescreen
+
 ###### Use Widescreen Ratio (16:9)
+
 ```scss
 @include widescreen;
 //or
@@ -209,8 +275,11 @@
 ```
 
 <br>
+
 #### withAll
+
 ###### Uses `box-sizing:border-box`
+
 ```scss
 @include withAll;
 //or
@@ -221,16 +290,20 @@
 ### B. With Options
 
 <br>
+
 #### Box Shadow Sizes
+
 ```scss
 @include useShadow($size);
 ```
+
 <dl>
 <dt>$size</dt>
 <dd>xs, s, m, l</dd>
 </dl>
 
 ##### extend equivalent:
+
 ```scss
 @extend %useShadow-[$size];
 ```
@@ -240,7 +313,9 @@
 ##### Typography
 
 <br>
+
 #### bodyCopy
+
 ###### Uses `font-kerning: none; text-rendering: optimizeLegibility; word-spacing: 0.02em;`
 
 ```scss
@@ -250,7 +325,9 @@
 ```
 
 <br>
+
 #### titles
+
 ###### Uses `font-kerning: normal; text-rendering: geometricPrecision; word-spacing: 0.01em;`
 
 ```scss
@@ -262,7 +339,9 @@
 ##### For Pseudo Elements
 
 <br>
+
 #### pseudo();
+
 ```scss
 @include pseudo($position, $type);
 ```
@@ -287,45 +366,65 @@
 Often used rules that should be in a grouped selector.
 
 <br>
+
 #### %absolute
+
 ###### `position:absolute`
 
 <br>
+
 #### %block
+
 ###### `display:block`
 
 <br>
+
 #### %center
+
 ###### `text-align:center`
 
 <br>
+
 #### %inline
+
 ###### `display:inline-block`
 
 <br>
+
 #### %fixed
+
 ###### `position:fixed`
 
 <br>
+
 #### %left
+
 ###### `text-align:left`
 
 <br>
+
 #### %none
+
 ###### `display:none`
 
 <br>
+
 #### %relative
+
 ###### `position:relative`
 
 <br>
+
 #### %right
+
 ###### `text-align:right`
 
 ##### CSS Reset
 
 <br>
+
 #### freshStart
+
 ###### General, output:
 
 ```css
@@ -363,7 +462,9 @@ address {
 ```
 
 <br>
+
 #### freshForms
+
 ###### Forms, output:
 
 ```css

@@ -1,6 +1,7 @@
 # Turntable Documentation
 
 #### Variable Objects
+
 Some CSS values are comma seperated, so some `@include`s will need those values as variable objects. To create one, just wrap the values in parentheses.
 
 ```scss
@@ -8,6 +9,7 @@ Some CSS values are comma seperated, so some `@include`s will need those values 
 ```
 
 #### Types of Values
+
 <dl>
 <dt>Number value</dt>
 <dd>3</dd>

@@ -94,11 +94,13 @@ All are setup to be just like the property accepting that property's valid value
 \* use _variable objects_
 
 Example use:
+
 ```scss
 @include transition(color 0.2s)
 ```
 
 #### Flex/Inline-Flex and CSS Grid
+
 ```scss
 @include display($type);
 ```
@@ -109,6 +111,7 @@ Example use:
 </dl>
 
 #### Linear Gradients
+
 ```scss
 @include linear-gradient($gradient, [$image])
 ```
