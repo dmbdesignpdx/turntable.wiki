@@ -99,6 +99,8 @@ Example use:
 @include transition(color 0.2s)
 ```
 
+<br>
+
 #### Flex/Inline-Flex and CSS Grid
 
 ```scss
@@ -109,6 +111,8 @@ Example use:
 <dt>$type</dt>
 <dd>flex, inline-flex, grid</dd>
 </dl>
+
+<br>
 
 #### Linear Gradients
 
