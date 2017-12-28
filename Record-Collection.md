@@ -1,5 +1,28 @@
 ### Custom Mixins
 
+- [**animate**](https://github.com/dmbdesignpdx/turntable/wiki/record-collection#animate)
+- [**between**](https://github.com/dmbdesignpdx/turntable/wiki/record-collection#between)
+- [**bound**](https://github.com/dmbdesignpdx/turntable/wiki/record-collection#bound)
+- [**change**](https://github.com/dmbdesignpdx/turntable/wiki/record-collection#change)
+- [**circle**](https://github.com/dmbdesignpdx/turntable/wiki/record-collection#circle)
+- [**flowage**](https://github.com/dmbdesignpdx/turntable/wiki/record-collection#flowage)
+- [**heart**](https://github.com/dmbdesignpdx/turntable/wiki/record-collection#heart)
+- [**maxwidth**](https://github.com/dmbdesignpdx/turntable/wiki/record-collection#maxwidth)
+- [**minwidth**](https://github.com/dmbdesignpdx/turntable/wiki/record-collection#minwidth)
+- [**numname**](https://github.com/dmbdesignpdx/turntable/wiki/record-collection#numname)
+- [**opague**](https://github.com/dmbdesignpdx/turntable/wiki/record-collection#opague)
+- [**oval**](https://github.com/dmbdesignpdx/turntable/wiki/record-collection#oval)
+- [**parallelogram**](https://github.com/dmbdesignpdx/turntable/wiki/record-collection#parallelogram)
+- [**prename**](https://github.com/dmbdesignpdx/turntable/wiki/record-collection#prename)
+- [**postname**](https://github.com/dmbdesignpdx/turntable/wiki/record-collection#postname)
+- [**ratio**](https://github.com/dmbdesignpdx/turntable/wiki/record-collection#ratio)
+- [**size**](https://github.com/dmbdesignpdx/turntable/wiki/record-collection#size)
+- [**there**](https://github.com/dmbdesignpdx/turntable/wiki/record-collection#there)
+- [**triangle**](https://github.com/dmbdesignpdx/turntable/wiki/record-collection#triangle)
+- [**view**](https://github.com/dmbdesignpdx/turntable/wiki/record-collection#view)
+- [**where**](https://github.com/dmbdesignpdx/turntable/wiki/record-collection#where)
+- [**xy**](https://github.com/dmbdesignpdx/turntable/wiki/record-collection#xy)
+
 <br>
 
 #### animate()
@@ -169,12 +192,12 @@
 
 <br>
 
-#### numName(){};
+#### numname(){};
 
 ###### Create Classes/IDs with a Common Name and Sequential Numbers
 
 ```scss
-@include numName($type, $name, $end, [$start]){ content };
+@include numname($type, $name, $end, [$start]){ content };
 ```
 
 <dl>
@@ -243,12 +266,12 @@
 
 <br>
 
-#### preName(){};
+#### prename(){};
 
 ###### Create Classes/IDs with a Common Prefix on Different Names
 
 ```scss
-@include preName($type, $prefix, $names){ content };
+@include prename($type, $prefix, $names){ content };
 ```
 
 <dl>
@@ -262,12 +285,12 @@
 
 <br>
 
-#### postName(){};
+#### postname(){};
 
 ###### Create Classes/IDs with a Common Name on Different Postfixes
 
 ```scss
-@include postName($type, $postfix, $names){ content };
+@include postname($type, $postfix, $names){ content };
 ```
 
 <dl>
