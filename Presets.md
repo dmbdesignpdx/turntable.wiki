@@ -1,8 +1,38 @@
 ### Predefined Rules as Includes or Placeholders
 
+1. [**Standard**](https://github.com/dmbdesignpdx/turntable/wiki/presets#standard)
+   - [**box**](https://github.com/dmbdesignpdx/turntable/wiki/presets#box)
+   - [**clear**](https://github.com/dmbdesignpdx/turntable/wiki/presets#clear)
+   - [**ctrabs**](https://github.com/dmbdesignpdx/turntable/wiki/presets#ctrabs)
+   - [**ctrBox**](https://github.com/dmbdesignpdx/turntable/wiki/presets#ctrbox)
+   - [**ctrRel**](https://github.com/dmbdesignpdx/turntable/wiki/presets#ctrrel)
+   - [**equal**](https://github.com/dmbdesignpdx/turntable/wiki/presets#equal)
+   - [**golden**](https://github.com/dmbdesignpdx/turntable/wiki/presets#golden)
+   - [**inlineBox**](https://github.com/dmbdesignpdx/turntable/wiki/presets#inlinebox)
+   - [**noBounding**](https://github.com/dmbdesignpdx/turntable/wiki/presets#nobounding)
+   - [**noBuffering**](https://github.com/dmbdesignpdx/turntable/wiki/presets#nobuffering)
+   - [**noLooks**](https://github.com/dmbdesignpdx/turntable/wiki/presets#nolooks)
+   - [**noOuty**](https://github.com/dmbdesignpdx/turntable/wiki/presets#noouty)
+   - [**noSelect**](https://github.com/dmbdesignpdx/turntable/wiki/presets#noselect)
+   - [**noSpacing**](https://github.com/dmbdesignpdx/turntable/wiki/presets#nospacing)
+   - [**noTap**](https://github.com/dmbdesignpdx/turntable/wiki/presets#notap)
+   - [**noTextAdjust**](https://github.com/dmbdesignpdx/turntable/wiki/presets#notextadjust)
+   - [**smoothfonts**](https://github.com/dmbdesignpdx/turntable/wiki/presets#smoothfonts)
+   - [**smoothMover**](https://github.com/dmbdesignpdx/turntable/wiki/presets#smoothmover)
+   - [**smoothParent**](https://github.com/dmbdesignpdx/turntable/wiki/presets#smoothparent)
+   - [**standard**](https://github.com/dmbdesignpdx/turntable/wiki/presets#standard)
+   - [**superSmooth**](https://github.com/dmbdesignpdx/turntable/wiki/presets#supersmooth)
+   - [**widescreen**](https://github.com/dmbdesignpdx/turntable/wiki/presets#widescreen)
+   - [**withAll**](https://github.com/dmbdesignpdx/turntable/wiki/presets#withall)
+2. [**With Options**](https://github.com/dmbdesignpdx/turntable/wiki/presets#with-options)
+   - [**Box Shadow Sizes**](https://github.com/dmbdesignpdx/turntable/wiki/presets#box-shadow-sizes)
+3. [**Special**](https://github.com/dmbdesignpdx/turntable/wiki/presets#special)
+   - [**bodyCopy**](https://github.com/dmbdesignpdx/turntable/wiki/presets#bodycopy)
+   - [**titles**](https://github.com/dmbdesignpdx/turntable/wiki/presets#titles)
+
 <br>
 
-### A. Standard
+### 1. Standard
 
 <br>
 

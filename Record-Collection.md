@@ -7,14 +7,14 @@
 - [**circle**](https://github.com/dmbdesignpdx/turntable/wiki/record-collection#circle)
 - [**flowage**](https://github.com/dmbdesignpdx/turntable/wiki/record-collection#flowage)
 - [**heart**](https://github.com/dmbdesignpdx/turntable/wiki/record-collection#heart)
-- [**maxwidth**](https://github.com/dmbdesignpdx/turntable/wiki/record-collection#maxwidth)
-- [**minwidth**](https://github.com/dmbdesignpdx/turntable/wiki/record-collection#minwidth)
-- [**numname**](https://github.com/dmbdesignpdx/turntable/wiki/record-collection#numname)
+- [**max**](https://github.com/dmbdesignpdx/turntable/wiki/record-collection#max)
+- [**min**](https://github.com/dmbdesignpdx/turntable/wiki/record-collection#min)
+- [**numName**](https://github.com/dmbdesignpdx/turntable/wiki/record-collection#numname)
 - [**opague**](https://github.com/dmbdesignpdx/turntable/wiki/record-collection#opague)
 - [**oval**](https://github.com/dmbdesignpdx/turntable/wiki/record-collection#oval)
 - [**parallelogram**](https://github.com/dmbdesignpdx/turntable/wiki/record-collection#parallelogram)
-- [**prename**](https://github.com/dmbdesignpdx/turntable/wiki/record-collection#prename)
-- [**postname**](https://github.com/dmbdesignpdx/turntable/wiki/record-collection#postname)
+- [**postName**](https://github.com/dmbdesignpdx/turntable/wiki/record-collection#postname)
+- [**preName**](https://github.com/dmbdesignpdx/turntable/wiki/record-collection#prename)
 - [**ratio**](https://github.com/dmbdesignpdx/turntable/wiki/record-collection#ratio)
 - [**size**](https://github.com/dmbdesignpdx/turntable/wiki/record-collection#size)
 - [**there**](https://github.com/dmbdesignpdx/turntable/wiki/record-collection#there)
@@ -160,14 +160,15 @@
 
 <br>
 
-#### maxwidth(){};
-
+#### max(){}
 
 ###### Media Query with Max-width
 
 
 ```scss
-@include maxwidth($breakpoint){ content };
+@include max($breakpoint) {
+   // content
+};
 ```
 
 <dl>
@@ -177,12 +178,14 @@
 
 <br>
 
-#### minwidth(){};
+#### min(){}
 
 ###### Media Query with Min-width
 
 ```scss
-@include minwidth($breakpoint){ content };
+@include min($breakpoint) {
+   // content
+};
 ```
 
 <dl>
@@ -192,12 +195,14 @@
 
 <br>
 
-#### numname(){};
+#### numName(){}
 
 ###### Create Classes/IDs with a Common Name and Sequential Numbers
 
 ```scss
-@include numname($type, $name, $end, [$start]){ content };
+@include numName($type, $name, $end, [$start]) {
+   // content
+};
 ```
 
 <dl>
@@ -266,18 +271,20 @@
 
 <br>
 
-#### prename(){};
+#### postName(){}
 
-###### Create Classes/IDs with a Common Prefix on Different Names
+###### Create Classes/IDs with a Common Name on Different Postfixes
 
 ```scss
-@include prename($type, $prefix, $names){ content };
+@include postName($type, $postfix, $names) {
+   // content
+};
 ```
 
 <dl>
 <dt>$type</dt>
 <dd><code>class</code> or <code>id</code></dd>
-<dt>$prefix</dt>
+<dt>$postfix</dt>
 <dd>Text value</dd>
 <dt>$names</dt>
 <dd>Text value. Comma seprated list.</dd>
@@ -285,18 +292,20 @@
 
 <br>
 
-#### postname(){};
+#### preName(){}
 
-###### Create Classes/IDs with a Common Name on Different Postfixes
+###### Create Classes/IDs with a Common Prefix on Different Names
 
 ```scss
-@include postname($type, $postfix, $names){ content };
+@include preName($type, $prefix, $names) {
+   // content
+};
 ```
 
 <dl>
 <dt>$type</dt>
 <dd><code>class</code> or <code>id</code></dd>
-<dt>$postfix</dt>
+<dt>$prefix</dt>
 <dd>Text value</dd>
 <dt>$names</dt>
 <dd>Text value. Comma seprated list.</dd>
