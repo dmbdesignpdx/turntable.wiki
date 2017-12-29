@@ -25,7 +25,7 @@ All are setup to be just like the property accepting that property's valid value
 - clip-path
 
 - filter
-- [**flex**](https://github.com/dmbdesignpdx/turntable/wiki/presets#flex-inline-flex-and-css-grid)
+- [**flex**](https://github.com/dmbdesignpdx/turntable/wiki/the-mixer#flexinline-flex-and-css-grid)
 - flex-basis
 - flex-direction
 - flex-grow
@@ -51,7 +51,7 @@ All are setup to be just like the property accepting that property's valid value
 
 - @keyframes
 
-- [**linear-gradient()**](https://github.com/dmbdesignpdx/turntable/wiki/presets#linear-gradients) \*
+- [**linear-gradient()**](https://github.com/dmbdesignpdx/turntable/wiki/the-mixer#linear-gradients) \*
 
 - mask
 - mask-clip
