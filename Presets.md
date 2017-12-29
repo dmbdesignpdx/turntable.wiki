@@ -1,6 +1,6 @@
 ### Predefined Rules as Includes or Placeholders
 
-1. [**Standard**](https://github.com/dmbdesignpdx/turntable/wiki/presets#standard)
+1. **Standard**
    - [**box**](https://github.com/dmbdesignpdx/turntable/wiki/presets#box)
    - [**clear**](https://github.com/dmbdesignpdx/turntable/wiki/presets#clear)
    - [**ctrabs**](https://github.com/dmbdesignpdx/turntable/wiki/presets#ctrabs)
@@ -24,9 +24,9 @@
    - [**superSmooth**](https://github.com/dmbdesignpdx/turntable/wiki/presets#supersmooth)
    - [**widescreen**](https://github.com/dmbdesignpdx/turntable/wiki/presets#widescreen)
    - [**withAll**](https://github.com/dmbdesignpdx/turntable/wiki/presets#withall)
-2. [**With Options**](https://github.com/dmbdesignpdx/turntable/wiki/presets#with-options)
+2. **With Options**
    - [**Box Shadow Sizes**](https://github.com/dmbdesignpdx/turntable/wiki/presets#box-shadow-sizes)
-3. [**Special**](https://github.com/dmbdesignpdx/turntable/wiki/presets#special)
+3. **Special**
    - [**bodyCopy**](https://github.com/dmbdesignpdx/turntable/wiki/presets#bodycopy)
    - [**titles**](https://github.com/dmbdesignpdx/turntable/wiki/presets#titles)
 

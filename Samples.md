@@ -1,5 +1,10 @@
 ### Custom Functions
 
+- [**shades**](https://github.com/dmbdesignpdx/turntable/wiki/presets#shades)
+- [**rel**](https://github.com/dmbdesignpdx/turntable/wiki/presets#rel)
+- [**ts**](https://github.com/dmbdesignpdx/turntable/wiki/presets#ts)
+- [**hex**](https://github.com/dmbdesignpdx/turntable/wiki/presets#hex)
+
 <br>
 
 #### shades()

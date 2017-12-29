@@ -13,7 +13,7 @@ All are setup to be just like the property accepting that property's valid value
 - animation-name
 - animation-play-state
 - animation-timing-function
-- :any *
+- :any \*
 - appearance
 
 - ::backdrop
@@ -25,7 +25,7 @@ All are setup to be just like the property accepting that property's valid value
 - clip-path
 
 - filter
-- flex
+- [**flex**](https://github.com/dmbdesignpdx/turntable/wiki/presets#flex-inline-flex-and-css-grid)
 - flex-basis
 - flex-direction
 - flex-grow
@@ -51,7 +51,7 @@ All are setup to be just like the property accepting that property's valid value
 
 - @keyframes
 
-- linear-gradient() *
+- [**linear-gradient()**](https://github.com/dmbdesignpdx/turntable/wiki/presets#linear-gradients) \*
 
 - mask
 - mask-clip
