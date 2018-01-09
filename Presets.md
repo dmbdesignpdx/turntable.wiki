@@ -391,9 +391,9 @@
 ```
 <dl>
 <dt>$position</dt>
-<dd>CSS `position` value.</dd>
+<dd>CSS <code>position</code> value.</dd>
 <dt>$type</dt>
-<dd>CSS `display` value.</dd>
+<dd>CSS <code>display</code> value.</dd>
 </dl>
 
 ```scss
@@ -405,6 +405,8 @@
 
 @extend %pseudoInAbs; // display:inline-block; position:absolute
 ```
+
+<br>
 
 ##### CSS Output Watch
 Often used rules that should be in a grouped selector.
