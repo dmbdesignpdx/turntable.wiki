@@ -1,6 +1,6 @@
 ### Vendor-Prefixed Mixins
 
-All are setup to be just like the property accepting that property's valid values. These are the supported prefixed properties, at-rules, functions, pseudo-classes, and pseudo-elements:
+All are setup to be just like the non-prefixed property accepting that property's valid values. These are the supported prefixed properties, at-rules, functions, pseudo-classes, and pseudo-elements:
 - align-content
 - align-items
 - align-self

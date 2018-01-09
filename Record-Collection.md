@@ -273,10 +273,10 @@
 
 #### postName(){}
 
-###### Create Classes/IDs with a Common Name on Different Postfixes
+###### Create Classes or IDs of a Common Name with Different Suffixes
 
 ```scss
-@include postName($type, $postfix, $names) {
+@include postName($type, $suffix, $names) {
    // content
 };
 ```
@@ -284,7 +284,7 @@
 <dl>
 <dt>$type</dt>
 <dd><code>class</code> or <code>id</code></dd>
-<dt>$postfix</dt>
+<dt>$suffix</dt>
 <dd>Text value</dd>
 <dt>$names</dt>
 <dd>Text value. Comma seprated list.</dd>
@@ -294,7 +294,7 @@
 
 #### preName(){}
 
-###### Create Classes/IDs with a Common Prefix on Different Names
+###### Create Classes or IDs of a Common Prefix with Different Names
 
 ```scss
 @include preName($type, $prefix, $names) {
@@ -349,7 +349,7 @@
 
 #### there()
 
-###### Absolute Positioning Shorthand (left-start)
+###### Absolute Positioning Shorthand (Left-Start)
 
 ```scss
 @include there($left [$top] [$right] [$bottom]);
@@ -409,7 +409,7 @@
 
 #### where()
 
-###### Absolute Positioning Shorthand (top-start)
+###### Absolute Positioning Shorthand (Top-start)
 
 ```scss
 @include where($top [$right] [$bottom] [$left]);
