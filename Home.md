@@ -1,8 +1,8 @@
 # Turntable Documentation
 
-#### Variable Objects
+#### Variable Groups
 
-Some CSS values are comma seperated, so some `@include`s will need those values as variable objects. To create one, just wrap the values in parentheses.
+Some CSS values are comma seperated, so some `@include`s will need those values as variable groups. To create one, just wrap the values in parentheses.
 
 ```scss
 @include example((value, value, value))

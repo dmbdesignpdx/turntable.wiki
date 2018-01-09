@@ -20,7 +20,7 @@ All are setup to be just like the property accepting that property's valid value
 - backface-visibility
 - background-clip
 - box-sizing
-- box-shadow
+- box-shadow \*
 
 - clip-path
 
@@ -91,12 +91,12 @@ All are setup to be just like the property accepting that property's valid value
 
 - @viewport
 
-\* use _variable objects_
+\* use _variable groups_. `box-shadow()` only needs a variable group for multiple shadows.
 
 Example use:
 
 ```scss
-@include transition(color 0.2s)
+@include transition(color 0.2s);
 ```
 
 <br>
@@ -117,12 +117,12 @@ Example use:
 #### Linear Gradients
 
 ```scss
-@include linear-gradient($gradient, [$image])
+@include linear-gradient(($gradient) [, ($image)])
 ```
 
 <dl>
 <dt>$gradient</dt>
-<dd>Linear Gradient Value as a variable object.</dd>
+<dd>CSS Linear Gradient Value as a variable group.</dd>
 <dt>$image</dt>
-<dd>(optional) A path to an image as a variable object.</dd>
+<dd>(optional) A path to an image as a variable group.</dd>
 </dl>

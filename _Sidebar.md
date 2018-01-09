@@ -5,5 +5,3 @@
 [**The Mixer**](https://github.com/dmbdesignpdx/turntable/wiki/the-mixer)
 
 [**Presets**](https://github.com/dmbdesignpdx/turntable/wiki/presets)
-
-[**Samples**](https://github.com/dmbdesignpdx/turntable/wiki/samples)

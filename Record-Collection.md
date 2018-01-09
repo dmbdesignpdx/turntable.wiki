@@ -32,7 +32,7 @@
 
 
 ```scss
-@include animate($transform, $transition, [$transform-origin]);
+@include animate($transform, $transition [, $transform-origin]);
 ```
 
 <dl>
@@ -200,7 +200,7 @@
 ###### Create Classes/IDs with a Common Name and Sequential Numbers
 
 ```scss
-@include numName($type, $name, $end, [$start]) {
+@include numName($type, $name, $end [, $start]) {
    // content
 };
 ```
@@ -318,7 +318,7 @@
 ###### Have an Element Maintain a Ratio
 
 ```scss
-@include ratio($width, [$length]);
+@include ratio($width [, $length]);
 ```
 
 <dl>
@@ -373,7 +373,7 @@
 ###### Create a Triangle
 
 ```scss
-@include triangle($width $height, $color, [$rotate]);
+@include triangle($width $height, $color [, $rotate]);
 ```
 
 <dl>
