@@ -30,7 +30,7 @@
    - [**bodyCopy**](https://github.com/dmbdesignpdx/turntable/wiki/presets#bodycopy)
    - [**titles**](https://github.com/dmbdesignpdx/turntable/wiki/presets#titles)
 4. **Samples (Functions)**
-   - [**shades**](https://github.com/dmbdesignpdx/turntable/wiki/presets#shades)
+   - [**value**](https://github.com/dmbdesignpdx/turntable/wiki/presets#value)
    - [**rel**](https://github.com/dmbdesignpdx/turntable/wiki/presets#rel)
    - [**ts**](https://github.com/dmbdesignpdx/turntable/wiki/presets#ts)
    - [**hex**](https://github.com/dmbdesignpdx/turntable/wiki/presets#hex)
@@ -541,12 +541,12 @@ textarea {
 
 ### 5. Samples (Functions)
 
-#### shades()
+#### value()
 
 ###### Lighten or Darken a Color
 
 ```scss
-shades($color, $amount)
+value($color, $amount)
 ```
 
 <dl>
