@@ -27,9 +27,7 @@
 
 #### animate()
 
-
 ###### Transform with Transition and Transform-Origin
-
 
 ```scss
 @include animate($transform, $transition [, $transform-origin]);
@@ -48,9 +46,7 @@
 
 #### between(){};
 
-
 ###### Media Query with Min-width and Max-width
-
 
 ```scss
 @include between($min, $max){ content };
@@ -67,9 +63,7 @@
 
 #### bound()
 
-
 ###### SVG Stroke Shorthand
-
 
 ```scss
 @include bound($size $color [$type]);
@@ -88,9 +82,7 @@
 
 #### change()
 
-
 ###### Transform with Transform-Origin
-
 
 ```scss
 @include change($transform, $transform-origin);
@@ -107,9 +99,7 @@
 
 #### circle()
 
-
 ###### Create a Circle
-
 
 ```scss
 @include circle($diameter);
@@ -124,9 +114,7 @@
 
 #### flowage()
 
-
 ###### Overflow X and Y Shorthand
-
 
 ```scss
 @include flowage($x $y);
@@ -143,9 +131,7 @@
 
 #### heart()
 
-
 ###### Create a Heart
-
 
 ```scss
 @include heart($width, $color);

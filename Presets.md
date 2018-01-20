@@ -1,6 +1,8 @@
 ### Predefined Rules as Includes or Placeholders and Functions
 
 1. **Standard**
+   - [**after**](https://github.com/dmbdesignpdx/turntable/wiki/presets#after)
+   - [**before**](https://github.com/dmbdesignpdx/turntable/wiki/presets#before)
    - [**box**](https://github.com/dmbdesignpdx/turntable/wiki/presets#box)
    - [**clear**](https://github.com/dmbdesignpdx/turntable/wiki/presets#clear)
    - [**ctrabs**](https://github.com/dmbdesignpdx/turntable/wiki/presets#ctrabs)
@@ -17,6 +19,7 @@
    - [**noSpacing**](https://github.com/dmbdesignpdx/turntable/wiki/presets#nospacing)
    - [**noTap**](https://github.com/dmbdesignpdx/turntable/wiki/presets#notap)
    - [**noTextAdjust**](https://github.com/dmbdesignpdx/turntable/wiki/presets#notextadjust)
+   - [**overlay**](https://github.com/dmbdesignpdx/turntable/wiki/presets#overlay)
    - [**smoothfonts**](https://github.com/dmbdesignpdx/turntable/wiki/presets#smoothfonts)
    - [**smoothMover**](https://github.com/dmbdesignpdx/turntable/wiki/presets#smoothmover)
    - [**smoothParent**](https://github.com/dmbdesignpdx/turntable/wiki/presets#smoothparent)
@@ -38,6 +41,26 @@
 <br>
 
 ### 1. Standard
+
+<br>
+
+#### after
+
+###### Creats Pseudo Element (after)
+
+```scss
+@include after { content };
+```
+
+<br>
+
+#### before
+
+###### Creats Pseudo Element (before)
+
+```scss
+@include before { content };
+```
 
 <br>
 
@@ -237,6 +260,16 @@
 @include noTextAdjust;
 //or
 @extend %noTextAdjust;
+```
+
+<br>
+
+#### overlay
+
+###### Creats Pseudo Element Full Width and Height on Top
+
+```scss
+@include overlay { content };
 ```
 
 <br>
