@@ -17,6 +17,7 @@
 - [**preName**](https://github.com/dmbdesignpdx/turntable/wiki/record-collection#prename)
 - [**ratio**](https://github.com/dmbdesignpdx/turntable/wiki/record-collection#ratio)
 - [**size**](https://github.com/dmbdesignpdx/turntable/wiki/record-collection#size)
+- [**target**](https://github.com/dmbdesignpdx/turntable/wiki/record-collection#target)
 - [**there**](https://github.com/dmbdesignpdx/turntable/wiki/record-collection#there)
 - [**triangle**](https://github.com/dmbdesignpdx/turntable/wiki/record-collection#triangle)
 - [**view**](https://github.com/dmbdesignpdx/turntable/wiki/record-collection#view)
@@ -329,6 +330,23 @@
 <dd>Pixel/Percentage value</dd>
 <dt>$height</dt>
 <dd>(optional) Pixel/Percentage value. If blank, height is assumed to be the same as width.</dd>
+</dl>
+
+<br>
+
+#### target(){}
+
+###### Target a browser using a predifined `@supports` argument
+
+```scss
+@include target($browser) { 
+	// content 
+};
+```
+
+<dl>
+<dt>$browser</dt>
+<dd>Text value. <code>blink</code> (for Chrome and Opera), <code>safari</code>, <code>firefox</code>, <code>edge</code></dd>
 </dl>
 
 <br>
