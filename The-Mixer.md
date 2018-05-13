@@ -22,18 +22,23 @@ All are setup to be just like the non-prefixed property accepting that property'
 - box-sizing
 - box-shadow \*
 
+- [**calc()**](https://github.com/dmbdesignpdx/turntable/wiki/the-mixer#calc)
 - clip-path
 
 - filter
-- [**flex**](https://github.com/dmbdesignpdx/turntable/wiki/the-mixer#flexinline-flex-and-css-grid)
+- [**flex**](https://github.com/dmbdesignpdx/turntable/wiki/the-mixer#flexinline-flex-and-css-gridinline-grid)
 - flex-basis
 - flex-direction
 - flex-grow
 - flex-shrink
 - flex-wrap
+- @font-face
+- font-feature-settings
+- font-kerning
 - font-smoothing
 - :fullscreen
 
+- [**grid**](https://github.com/dmbdesignpdx/turntable/wiki/the-mixer#flexinline-flex-and-css-gridinline-grid)
 - grid-align-self
 - grid-column-end
 - grid-column-span
@@ -101,7 +106,22 @@ Example use:
 
 <br>
 
-#### Flex/Inline-Flex and CSS Grid
+#### calc()
+
+```scss
+@include calc($property, $value);
+```
+
+<dl>
+<dt>$property</dt>
+<dd>CSS Property.</dd>
+<dt>$value</dt>
+<dd>CSS Value.</dd>
+</dl>
+
+<br>
+
+#### Flex/Inline-Flex and CSS Grid/Inline-Grid
 
 ```scss
 @include display($type);
@@ -109,10 +129,25 @@ Example use:
 
 <dl>
 <dt>$type</dt>
-<dd>flex, inline-flex, grid</dd>
+<dd>CSS Value. flex, inline-flex, inline-grid, grid</dd>
 </dl>
 
 <br>
+
+#### Font Face
+
+```scss
+@include font-face($name, $source [, $full]);
+```
+
+<dl>
+<dt>$name</dt>
+<dd>String. Name of the font to be used.</dd>
+<dt>$source</dt>
+<dd>String. The path to the font (leave the extension out).</dd>
+<dt>$full</dt>
+<dd>(optional) Boolean. Use all formats. Default: false.</dd>
+</dl>
 
 #### Linear Gradients
 
@@ -122,7 +157,7 @@ Example use:
 
 <dl>
 <dt>$gradient</dt>
-<dd>CSS Linear Gradient Value as a variable group.</dd>
+<dd>Variable Group. A CSS linear-gradient value.</dd>
 <dt>$image</dt>
-<dd>(optional) A path to an image as a variable group.</dd>
+<dd>(optional) Variable Group. A path to an image.</dd>
 </dl>

@@ -1,4 +1,4 @@
-### Predefined Rules as Includes or Placeholders and Functions
+### Predefined Rules as Includes/Placeholders and Functions
 
 1. **Standard**
    - [**after**](https://github.com/dmbdesignpdx/turntable/wiki/presets#after)
@@ -29,9 +29,12 @@
    - [**withAll**](https://github.com/dmbdesignpdx/turntable/wiki/presets#withall)
 2. **With Options**
    - [**Box Shadow Sizes**](https://github.com/dmbdesignpdx/turntable/wiki/presets#box-shadow-sizes)
+	- [**pseudo**](https://github.com/dmbdesignpdx/turntable/wiki/record-collection#pseudo)
 3. **Special**
-   - [**bodyCopy**](https://github.com/dmbdesignpdx/turntable/wiki/presets#bodycopy)
-   - [**titles**](https://github.com/dmbdesignpdx/turntable/wiki/presets#titles)
+   - [**longCopy**](https://github.com/dmbdesignpdx/turntable/wiki/presets#longcopy)
+	- [**shortCopy**](https://github.com/dmbdesignpdx/turntable/wiki/presets#shortcopy)
+   - [**title**](https://github.com/dmbdesignpdx/turntable/wiki/presets#title)
+   - [**CSS Output Watch**](https://github.com/dmbdesignpdx/turntable/wiki/presets#css-output-watch)
 4. **Samples (Functions)**
    - [**value**](https://github.com/dmbdesignpdx/turntable/wiki/presets#value)
    - [**rel**](https://github.com/dmbdesignpdx/turntable/wiki/presets#rel)
@@ -46,7 +49,7 @@
 
 #### after
 
-###### Creats Pseudo Element (after)
+###### Creates Pseudo Element (after)
 
 ```scss
 @include after { content };
@@ -56,7 +59,7 @@
 
 #### before
 
-###### Creats Pseudo Element (before)
+###### Creates Pseudo Element (before)
 
 ```scss
 @include before { content };
@@ -66,7 +69,7 @@
 
 #### box
 
-###### Uses `display:flex`
+###### Uses `display:flex` (with Its Prefixes)
 
 ```scss
 @include box;
@@ -110,7 +113,7 @@
 
 #### ctrBox
 
-###### Center with Flexbox
+###### Center with Flexbox (For Parent)
 
 ```scss
 @include ctrBox;
@@ -266,7 +269,7 @@
 
 #### overlay
 
-###### Creats Pseudo Element Full Width and Height on Top
+###### Creates Pseudo Element Full Width and Height on Top
 
 ```scss
 @include overlay { content };
@@ -381,6 +384,21 @@
 
 <br>
 
+#### target
+
+###### To use code only with a specific browser
+
+```scss
+@include target($browser){ content };
+```
+
+<dl>
+<dt>$browser</dt>
+<dd>blink, safari, firefox, edge</dd>
+</dl>
+
+<br>
+
 ### 3. Special
 
 <br>
@@ -389,26 +407,38 @@
 
 <br>
 
-#### bodyCopy
+#### longCopy
 
-###### Uses `font-kerning:none; text-rendering:optimizeLegibility; word-spacing:0.02em;`
+###### Uses `text-rendering: optimizeSpeed`
 
 ```scss
-@include bodyCopy;
+@include longCopy;
 //or
-@extend %bodyCopy;
+@extend %longCopy;
 ```
 
 <br>
 
-#### titles
+#### shortCopy
 
-###### Uses `font-kerning:normal; text-rendering:geometricPrecision; word-spacing:0.01em;`
+###### Uses `font-feature-settings: "kern" 1, "liga" 1; font-kerning: normal`
 
 ```scss
-@include titles;
+@include shortCopy;
 //or
-@extend %titles;
+@extend %shortCopy;
+```
+
+<br>
+
+#### title
+
+###### Uses `text-rendering:geometricPrecision; font-feature-settings: "kern" 1; font-kerning:normal;`
+
+```scss
+@include title;
+//or
+@extend %title;
 ```
 
 <br>
@@ -417,26 +447,20 @@
 
 <br>
 
-#### pseudo();
+#### pseudo
 
 ```scss
-@include pseudo($position, $type);
+@include pseudo($position);
 ```
 <dl>
 <dt>$position</dt>
 <dd>CSS <code>position</code> value.</dd>
-<dt>$type</dt>
-<dd>CSS <code>display</code> value.</dd>
 </dl>
 
 ```scss
-@extend %pseudoRel;   // display:block; position:relative
+@extend %pseudoRel;   // position:relative
 
-@extend %pseudoAbs;   // display:block; position:absolute
-
-@extend %pseudoInRel; // display:inline-block; position:relative
-
-@extend %pseudoInAbs; // display:inline-block; position:absolute
+@extend %pseudoAbs;   // position:absolute
 ```
 
 <br>
