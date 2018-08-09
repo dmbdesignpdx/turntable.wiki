@@ -20,25 +20,25 @@ Some CSS values are comma seperated, so some `@include`s will need those values 
 
 <br>
 
-#### Types of Values
+#### Data Types
 
 <dl>
-<dt>Number</dt>
-<dd>3</dd>
-<dt>String</dt>
-<dd>"words and such"</dd>
-<dt>Pixel</dt>
-<dd>12px</dd>
-<dt>Percentage</dt>
-<dd>50%</dd>
-<dt>Text</dt>
-<dd>plain and simple</dd>
-<dt>Color</dt>
-<dd>rgb(231,31,89)</dd>
-<dt>Variable Group</dt>
-<dd>(2px, solid)</dd>
-<dt>CSS Value</dt>
-<dd>block</dd>
+<dt>&lt;number&gt;</dt>
+<dd>Any real number: 3, 0.78, -5</dd>
+<dt>&lt;string&gt;</dt>
+<dd>Text surrounded by single or double quotes: "words and such"</dd>
+<dt>&lt;pixel&gt;</dt>
+<dd>Any real number using the <code>px</code> unit: 12px</dd>
+<dt>&lt;percentage&gt;</dt>
+<dd>Any real number using the <code>%</code> unit: 50%</dd>
+<dt>&lt;text&gt;</dt>
+<dd>Plain text with no quotes: just plain and simple</dd>
+<dt>&lt;color&gt;</dt>
+<dd>Any CSS color type: rgb(231,31,89), #000</dd>
+<dt>&lt;variable-group&gt;</dt>
+<dd>A group of values surrounded by parenthesis: (2px, solid)</dd>
+<dt>&lt;css-value&gt;</dt>
+<dd>Any valid CSS value: block, left, none</dd>
 </dl>
 
 <br>
